@@ -1,6 +1,6 @@
-Welcome to the horsetastic wiki!
+# Welcome to the horsetastic wiki!
 
-Items:
+## Items:
 
 Gem of the Undead
 
@@ -13,8 +13,9 @@ Skeleton Horse in a saddle
 
 Blinky's saddle
 
+#
 
-Entities:
+## Entities:
 
 Horse in a saddle
 
