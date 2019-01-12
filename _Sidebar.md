@@ -1,6 +1,5 @@
-# Welcome to the horsetastic wiki!
 
-## Items:
+# Navigation:
 
 [Gem of the Undead](https://github.com/unnamedDE/horsetastic/wiki/Gem-of-the-Undead)
 
