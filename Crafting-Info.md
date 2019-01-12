@@ -1,0 +1,3 @@
+# Crafting Info
+
+The images are edited to fit input and output into one image for convenience. Just put the items in the slot like displayed on the left side and then you will get the output on the right side...
